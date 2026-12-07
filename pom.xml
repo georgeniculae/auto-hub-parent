@@ -12,7 +12,7 @@
 
     <groupId>com.autohub</groupId>
     <artifactId>auto-hub-parent</artifactId>
-    <version>0.3.9-SNAPSHOT</version>
+    <version>0.4.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>Auto Hub Parent</name>
@@ -55,7 +55,7 @@
 
         <caffeine.version>3.3.1</caffeine.version>
 
-        <flying-saucer-pdf-openpdf.version>9.4.0</flying-saucer-pdf-openpdf.version>
+        <flying-saucer-pdf.version>9.4.0</flying-saucer-pdf.version>
 
         <p6spy.version>2.1.0</p6spy.version>
     </properties>
@@ -219,8 +219,8 @@
             <!-- OpenPDF dependency -->
             <dependency>
                 <groupId>org.xhtmlrenderer</groupId>
-                <artifactId>flying-saucer-pdf-openpdf</artifactId>
-                <version>${flying-saucer-pdf-openpdf.version}</version>
+                <artifactId>flying-saucer-pdf</artifactId>
+                <version>${flying-saucer-pdf.version}</version>
             </dependency>
             <!-- END: OpenPDF dependency -->
 
